@@ -14,8 +14,8 @@ I'm an electronics engineer with a passion for building low-level systems that *
 
 ### 🛠️ Tech I Work With
 
-- **HDL**: Verilog, VHDL, Lucid
-- **Languages**: Python, C, Verilog, Bash
+- **HDL**: Verilog, VHDL.
+- **Languages**: Python, C, Bash
 - **Platforms**: Lattice MachXO2, Xilinx Artix-7, VSCode, Arduino
 - **Tools**: Lattice Diamond, Vivado, KiCad, Logic Analyzers, oscilloscopes
 - **Protocols**: SPI, UART, I2C, PWM, GPIO
