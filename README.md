@@ -15,8 +15,8 @@ I'm an electronics engineer with a passion for building low-level systems that *
 ### 🛠️ Tech I Work With
 
 - **HDL**: Verilog, VHDL, Lucid
-- **Languages**: Python, C, F#, Bash
-- **Platforms**: Lattice MachXO2, Xilinx Artix-7, Raspberry Pi Pico, Arduino
+- **Languages**: Python, C, Verilog, Bash
+- **Platforms**: Lattice MachXO2, Xilinx Artix-7, VSCode, Arduino
 - **Tools**: Lattice Diamond, Vivado, KiCad, Logic Analyzers, oscilloscopes
 - **Protocols**: SPI, UART, I2C, PWM, GPIO
 
@@ -53,7 +53,7 @@ I’m open to:
 ### 📫 Get in Touch
 
 - ✉️ Email: `alya.leah.13@gmail.com` 
-- 💼 [LinkedIn](https://www.linkedin.com/in/yourname/) 
+- 💼 [LinkedIn](https://www.linkedin.com/in/alexandra-leah-kirakosian/) 
 - 📍 Based in Northern Israel | 🇮🇱 Available for on-site or remote roles
 
 ---
